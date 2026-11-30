@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+out/
+output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and environment
+.vscode/
+.idea/
+*.log
+.env
+.env.local
+coverage/
